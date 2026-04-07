@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "665084126832",
+    "project_id": "fruits-store-ed51f",
+    "storage_bucket": "fruits-store-ed51f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665084126832:android:de24313fa691bfdd7f36b5",
+        "android_client_info": {
+          "package_name": "com.example.fruits_dashboard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "665084126832-cqh1mheer8nki2djgc3n8pcp9andchct.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2V8JP3-1yeKy3Y1gCpjeUgi2lFHbX7oU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "665084126832-cqh1mheer8nki2djgc3n8pcp9andchct.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "665084126832-3kvblhonkdap25sp26hn20hs4g81fb37.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fruitsShop"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665084126832:android:968955926bf264da7f36b5",
+        "android_client_info": {
+          "package_name": "com.example.fruits_shop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "665084126832-n2e0iilp1bj64ebqqe6ntdoc3f16op6u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fruits_shop",
+            "certificate_hash": "1a883430cdbc6ca0ece1c26c31597b961956fccc"
+          }
+        },
+        {
+          "client_id": "665084126832-cqh1mheer8nki2djgc3n8pcp9andchct.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2V8JP3-1yeKy3Y1gCpjeUgi2lFHbX7oU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "665084126832-cqh1mheer8nki2djgc3n8pcp9andchct.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "665084126832-3kvblhonkdap25sp26hn20hs4g81fb37.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fruitsShop"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
